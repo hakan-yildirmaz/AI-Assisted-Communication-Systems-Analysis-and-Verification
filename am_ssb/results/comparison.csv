@@ -1,0 +1,130 @@
+signal,quantity,analytical,measured,unit,metric,error,method,status
+Single-tone AM,local minima count per period,1,1,count,relative fraction,0.0,circular neighbors,PASS
+Single-tone AM,minimum 1 time,0.5,0.5,ms,relative fraction,0.0,circular neighbors,PASS
+Single-tone AM,global maximum time,0,0.0,ms,absolute,0.0,first period maximum,PASS
+Single-tone AM,minimum envelope,0.4,0.39999999999999986,V,relative fraction,4.163336342344337e-16,RF analytic magnitude,PASS
+Single-tone AM,maximum envelope,1.6,1.6,V,relative fraction,0.0,RF analytic magnitude,PASS
+Single-tone AM,extrema ratio,0.6,0.6000000000000001,1,relative fraction,1.8503717077085943e-16,measured envelope,PASS
+Single-tone AM,modulation index,0.6,0.6000000000000001,1,relative fraction,1.8503717077085943e-16,L02A p39 using measured RF and baseband extrema,PASS
+Single-tone AM,negative excursion depth,0.6,0.6000000000000001,1,relative fraction,1.8503717077085943e-16,recovered index times negative excursion,PASS
+Single-tone AM,nonpositive signed envelope samples,0,0,count,absolute,0,coherent complex demodulation,PASS
+Single-tone AM,full envelope max residual,0,1.3467005288703149e-12,V,absolute,1.3467005288703149e-12,all RF analytic magnitudes,PASS
+Two-tone AM,local minima count per period,2,2,count,relative fraction,0.0,circular neighbors,PASS
+Two-tone AM,minimum 1 time,0.3333333333333333,0.3333333333333333,ms,relative fraction,0.0,circular neighbors,PASS
+Two-tone AM,minimum 2 time,0.6666666666666666,0.6666666666666666,ms,relative fraction,0.0,circular neighbors,PASS
+Two-tone AM,global maximum time,0,0.0,ms,absolute,0.0,first period maximum,PASS
+Two-tone AM,minimum envelope,0.7,0.6999999999999905,V,relative fraction,1.3481279584734044e-14,RF analytic magnitude,PASS
+Two-tone AM,maximum envelope,1.6,1.6000000000000003,V,relative fraction,1.3877787807814457e-16,RF analytic magnitude,PASS
+Two-tone AM,extrema ratio,0.391304347826087,0.39130434782609275,1,relative fraction,1.4753630416129858e-14,measured envelope,PASS
+Two-tone AM,modulation index,0.6,0.6000000000000103,1,relative fraction,1.7208456881689926e-14,L02A p39 using measured RF and baseband extrema,PASS
+Two-tone AM,negative excursion depth,0.3,0.30000000000000515,1,relative fraction,1.7208456881689926e-14,recovered index times negative excursion,PASS
+Two-tone AM,nonpositive signed envelope samples,0,0,count,absolute,0,coherent complex demodulation,PASS
+Two-tone AM,full envelope max residual,0,1.3438139490062895e-12,V,absolute,1.3438139490062895e-12,all RF analytic magnitudes,PASS
+Single-tone AM,positive line count,3,3,count,relative fraction,0.0,peak detection,PASS
+Single-tone AM,line 69 kHz frequency,69000,69000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line 69 kHz coefficient real,0.15,0.14999999999999608,V,relative fraction,2.609024107869118e-14,complex FFT/N,PASS
+Single-tone AM,line 69 kHz coefficient imaginary,0,-3.263582147684894e-14,V,absolute,3.263582147684894e-14,complex FFT/N,PASS
+Single-tone AM,line -69 kHz frequency,-69000,-69000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line -69 kHz coefficient real,0.15,0.14999999999999608,V,relative fraction,2.609024107869118e-14,complex FFT/N,PASS
+Single-tone AM,line -69 kHz coefficient imaginary,0,3.263970604658444e-14,V,absolute,3.263970604658444e-14,complex FFT/N,PASS
+Single-tone AM,tone 69000 peak,0.3,0.29999999999999216,V,relative fraction,2.609024107869118e-14,paired FFT amplitude,PASS
+Single-tone AM,tone 69000 power,0.045,0.044999999999997646,V^2,relative fraction,5.227300074276779e-14,paired FFT power,PASS
+Single-tone AM,line 70 kHz frequency,70000,70000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line 70 kHz coefficient real,0.5,0.49999999999999956,V,relative fraction,8.881784197001252e-16,complex FFT/N,PASS
+Single-tone AM,line 70 kHz coefficient imaginary,0,-1.0951377796600425e-13,V,absolute,1.0951377796600425e-13,complex FFT/N,PASS
+Single-tone AM,line -70 kHz frequency,-70000,-70000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line -70 kHz coefficient real,0.5,0.4999999999999995,V,relative fraction,9.992007221626409e-16,complex FFT/N,PASS
+Single-tone AM,line -70 kHz coefficient imaginary,0,1.0949498146366947e-13,V,absolute,1.0949498146366947e-13,complex FFT/N,PASS
+Single-tone AM,tone 70000 peak,1.0,0.9999999999999991,V,relative fraction,8.881784197001252e-16,paired FFT amplitude,PASS
+Single-tone AM,tone 70000 power,0.5,0.4999999999999991,V^2,relative fraction,1.7763568394002505e-15,paired FFT power,PASS
+Single-tone AM,line 71 kHz frequency,71000,71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line 71 kHz coefficient real,0.15,0.15000000000000185,V,relative fraction,1.2397490441647582e-14,complex FFT/N,PASS
+Single-tone AM,line 71 kHz coefficient imaginary,0,-3.7733936450999326e-14,V,absolute,3.7733936450999326e-14,complex FFT/N,PASS
+Single-tone AM,line -71 kHz frequency,-71000,-71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Single-tone AM,line -71 kHz coefficient real,0.15,0.15000000000000183,V,relative fraction,1.2212453270876722e-14,complex FFT/N,PASS
+Single-tone AM,line -71 kHz coefficient imaginary,0,3.7735463728199983e-14,V,absolute,3.7735463728199983e-14,complex FFT/N,PASS
+Single-tone AM,tone 71000 peak,0.3,0.3000000000000037,V,relative fraction,1.2397490441647582e-14,paired FFT amplitude,PASS
+Single-tone AM,tone 71000 power,0.045,0.045000000000001115,V^2,relative fraction,2.4825820411756973e-14,paired FFT power,PASS
+Single-tone AM,conjugacy max residual,0,6.325431996638328e-17,V,absolute,6.325431996638328e-17,all FFT bins,PASS
+Single-tone AM,total power detected pairs,0.59,0.5899999999999979,V^2,relative fraction,3.575294486081013e-15,detected pairs,PASS
+Single-tone AM,total power Parseval all bins,0.59,0.5899999999999979,V^2,relative fraction,3.575294486081013e-15,Parseval all bins,PASS
+Single-tone AM,total power time mean square,0.59,0.589999999999998,V^2,relative fraction,3.387121092076749e-15,time mean square,PASS
+Single-tone AM,carrier power,0.5,0.4999999999999991,V^2,relative fraction,1.7763568394002505e-15,detected pairs grouped around largest peak,PASS
+Single-tone AM,LSB power,0.045,0.044999999999997646,V^2,relative fraction,5.227300074276779e-14,detected pairs grouped around largest peak,PASS
+Single-tone AM,USB power,0.045,0.045000000000001115,V^2,relative fraction,2.4825820411756973e-14,detected pairs grouped around largest peak,PASS
+Single-tone AM,all sidebands power,0.09,0.08999999999999876,V^2,relative fraction,1.3723590165505408e-14,detected pairs grouped around largest peak,PASS
+Single-tone AM,efficiency,0.15254237288135594,0.1525423728813544,1,relative fraction,1.0189380203781992e-14,measured sideband/line power,PASS
+Single-tone AM,transmission bandwidth,2000,2000.0,Hz,relative fraction,0.0,outer detected positive peaks,PASS
+Two-tone AM,positive line count,5,5,count,relative fraction,0.0,peak detection,PASS
+Two-tone AM,line 68 kHz frequency,68000,68000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line 68 kHz coefficient real,0.05,0.049999999999997276,V,relative fraction,5.4539706084710815e-14,complex FFT/N,PASS
+Two-tone AM,line 68 kHz coefficient imaginary,0,-1.1032540581628343e-14,V,absolute,1.1032540581628343e-14,complex FFT/N,PASS
+Two-tone AM,line -68 kHz frequency,-68000,-68000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line -68 kHz coefficient real,0.05,0.049999999999997276,V,relative fraction,5.4539706084710815e-14,complex FFT/N,PASS
+Two-tone AM,line -68 kHz coefficient imaginary,0,1.1032190588468185e-14,V,absolute,1.1032190588468185e-14,complex FFT/N,PASS
+Two-tone AM,tone 68000 peak,0.1,0.09999999999999455,V,relative fraction,5.4539706084710815e-14,paired FFT amplitude,PASS
+Two-tone AM,tone 68000 power,0.005000000000000001,0.004999999999999455,V^2,relative fraction,1.0911410663894114e-13,paired FFT power,PASS
+Two-tone AM,line 69 kHz frequency,69000,69000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line 69 kHz coefficient real,0.1,0.0999999999999963,V,relative fraction,3.70536934468646e-14,complex FFT/N,PASS
+Two-tone AM,line 69 kHz coefficient imaginary,0,-2.2471131545066045e-14,V,absolute,2.2471131545066045e-14,complex FFT/N,PASS
+Two-tone AM,line -69 kHz frequency,-69000,-69000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line -69 kHz coefficient real,0.1,0.0999999999999963,V,relative fraction,3.70536934468646e-14,complex FFT/N,PASS
+Two-tone AM,line -69 kHz coefficient imaginary,0,2.2475488634837572e-14,V,absolute,2.2475488634837572e-14,complex FFT/N,PASS
+Two-tone AM,tone 69000 peak,0.2,0.1999999999999926,V,relative fraction,3.70536934468646e-14,paired FFT amplitude,PASS
+Two-tone AM,tone 69000 power,0.020000000000000004,0.01999999999999852,V^2,relative fraction,7.424616477180733e-14,paired FFT power,PASS
+Two-tone AM,line 70 kHz frequency,70000,70000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line 70 kHz coefficient real,0.5,0.4999999999999996,V,relative fraction,7.771561172376096e-16,complex FFT/N,PASS
+Two-tone AM,line 70 kHz coefficient imaginary,0,-1.0905707223363864e-13,V,absolute,1.0905707223363864e-13,complex FFT/N,PASS
+Two-tone AM,line -70 kHz frequency,-70000,-70000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line -70 kHz coefficient real,0.5,0.4999999999999996,V,relative fraction,7.771561172376096e-16,complex FFT/N,PASS
+Two-tone AM,line -70 kHz coefficient imaginary,0,1.0908542823249812e-13,V,absolute,1.0908542823249812e-13,complex FFT/N,PASS
+Two-tone AM,tone 70000 peak,1.0,0.9999999999999992,V,relative fraction,7.771561172376096e-16,paired FFT amplitude,PASS
+Two-tone AM,tone 70000 power,0.5,0.4999999999999992,V^2,relative fraction,1.5543122344752192e-15,paired FFT power,PASS
+Two-tone AM,line 71 kHz frequency,71000,71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line 71 kHz coefficient real,0.1,0.10000000000000145,V,relative fraction,1.4432899320127035e-14,complex FFT/N,PASS
+Two-tone AM,line 71 kHz coefficient imaginary,0,-2.6790251925310215e-14,V,absolute,2.6790251925310215e-14,complex FFT/N,PASS
+Two-tone AM,line -71 kHz frequency,-71000,-71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line -71 kHz coefficient real,0.1,0.10000000000000145,V,relative fraction,1.4432899320127035e-14,complex FFT/N,PASS
+Two-tone AM,line -71 kHz coefficient imaginary,0,2.6795936558573818e-14,V,absolute,2.6795936558573818e-14,complex FFT/N,PASS
+Two-tone AM,tone 71000 peak,0.2,0.2000000000000029,V,relative fraction,1.4432899320127035e-14,paired FFT amplitude,PASS
+Two-tone AM,tone 71000 power,0.020000000000000004,0.02000000000000058,V^2,relative fraction,2.879640970121499e-14,paired FFT power,PASS
+Two-tone AM,line 72 kHz frequency,72000,72000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line 72 kHz coefficient real,0.05,0.050000000000001675,V,relative fraction,3.344546861683284e-14,complex FFT/N,PASS
+Two-tone AM,line 72 kHz coefficient imaginary,0,-1.2540274787763111e-14,V,absolute,1.2540274787763111e-14,complex FFT/N,PASS
+Two-tone AM,line -72 kHz frequency,-72000,-72000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+Two-tone AM,line -72 kHz coefficient real,0.05,0.050000000000001675,V,relative fraction,3.344546861683284e-14,complex FFT/N,PASS
+Two-tone AM,line -72 kHz coefficient imaginary,0,1.2538967308285129e-14,V,absolute,1.2538967308285129e-14,complex FFT/N,PASS
+Two-tone AM,tone 72000 peak,0.1,0.10000000000000335,V,relative fraction,3.344546861683284e-14,paired FFT amplitude,PASS
+Two-tone AM,tone 72000 power,0.005000000000000001,0.005000000000000335,V^2,relative fraction,6.678685382510706e-14,paired FFT power,PASS
+Two-tone AM,conjugacy max residual,0,8.580411444150717e-17,V,absolute,8.580411444150717e-17,all FFT bins,PASS
+Two-tone AM,total power detected pairs,0.55,0.5499999999999982,V^2,relative fraction,3.4315984397504836e-15,detected pairs,PASS
+Two-tone AM,total power Parseval all bins,0.55,0.5499999999999982,V^2,relative fraction,3.4315984397504836e-15,Parseval all bins,PASS
+Two-tone AM,total power time mean square,0.55,0.5499999999999983,V^2,relative fraction,3.2297397080004553e-15,time mean square,PASS
+Two-tone AM,carrier power,0.5,0.4999999999999992,V^2,relative fraction,1.5543122344752192e-15,detected pairs grouped around largest peak,PASS
+Two-tone AM,LSB power,0.025,0.024999999999997975,V^2,relative fraction,8.104628079763643e-14,detected pairs grouped around largest peak,PASS
+Two-tone AM,USB power,0.025,0.025000000000000914,V^2,relative fraction,3.649858193455202e-14,detected pairs grouped around largest peak,PASS
+Two-tone AM,all sidebands power,0.05,0.04999999999999889,V^2,relative fraction,2.220446049250313e-14,detected pairs grouped around largest peak,PASS
+Two-tone AM,efficiency,0.09090909090909091,0.0909090909090892,1,relative fraction,1.877664690397296e-14,measured sideband/line power,PASS
+Two-tone AM,transmission bandwidth,4000,4000.0,Hz,relative fraction,0.0,outer detected positive peaks,PASS
+USB,positive line count,1,1,count,relative fraction,0.0,peak detection,PASS
+USB,line 71 kHz frequency,71000,71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+USB,line 71 kHz coefficient real,0.25,0.24999999999999986,V,relative fraction,5.551115123125783e-16,complex FFT/N,PASS
+USB,line 71 kHz coefficient imaginary,0,-5.5043245565644036e-14,V,absolute,5.5043245565644036e-14,complex FFT/N,PASS
+USB,line -71 kHz frequency,-71000,-71000.0,Hz,relative fraction,0.0,detected peak and mirror bin,PASS
+USB,line -71 kHz coefficient real,0.25,0.2499999999999998,V,relative fraction,7.771561172376096e-16,complex FFT/N,PASS
+USB,line -71 kHz coefficient imaginary,0,5.504272143234184e-14,V,absolute,5.504272143234184e-14,complex FFT/N,PASS
+USB,tone 71000 peak,0.5,0.4999999999999997,V,relative fraction,5.551115123125783e-16,paired FFT amplitude,PASS
+USB,tone 71000 power,0.125,0.12499999999999986,V^2,relative fraction,1.1102230246251565e-15,paired FFT power,PASS
+USB,conjugacy max residual,0,5.551362559532612e-17,V,absolute,5.551362559532612e-17,all FFT bins,PASS
+USB,total power detected pairs,0.125,0.12499999999999986,V^2,relative fraction,1.1102230246251565e-15,detected pairs,PASS
+USB,total power Parseval all bins,0.125,0.12499999999999983,V^2,relative fraction,1.3322676295501878e-15,Parseval all bins,PASS
+USB,total power time mean square,0.125,0.12499999999999988,V^2,relative fraction,9.992007221626409e-16,time mean square,PASS
+USB,positive line span,0,0.0,Hz,absolute,0.0,outer detected positive peaks,PASS
+USB,nominal channel bandwidth,1000,,Hz,not measurable from one line,,course channel definition,THEORY ONLY
+USB,carrier residual,0,3.4905284716125514e-15,V,absolute,3.4905284716125514e-15,probe at specified rejection frequency,PASS
+USB,carrier / wanted amplitude,0,1.3962113886450214e-14,1,absolute,1.3962113886450214e-14,amplitude normalized to USB,PASS
+USB,unwanted LSB residual,0,6.453275409391264e-16,V,absolute,6.453275409391264e-16,probe at specified rejection frequency,PASS
+USB,unwanted LSB / wanted amplitude,0,2.5813101637565072e-15,1,absolute,2.5813101637565072e-15,amplitude normalized to USB,PASS
+Hilbert,signed sine max residual,0,1.454392162258955e-14,1,absolute,1.454392162258955e-14,pointwise comparison,PASS
+Hilbert,peak amplitude,1,1.0,1,relative fraction,0.0,complex projection,PASS
+Hilbert,phase versus cosine,-90,-90.0,deg,relative fraction,0.0,complex projection,PASS
